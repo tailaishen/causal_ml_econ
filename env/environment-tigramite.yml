@@ -1,0 +1,18 @@
+name: tigramite
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - numba
+  - pandas
+  - scikit-learn
+  - statsmodels        # stationarity tests (ADF/KPSS)
+  - matplotlib
+  - seaborn
+  - networkx
+  - openpyxl           # read/write the xlsx paper guide
+  - jupyterlab
+  - ipykernel
+  - tigramite=5.2.10.1 # LPCMCI, PCMCI+; SVAR-RFCI code from the tigramite GitHub repo runs here too

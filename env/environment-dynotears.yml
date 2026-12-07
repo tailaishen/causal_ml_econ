@@ -1,0 +1,11 @@
+name: dynotears
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10        # causalnex supports up to 3.10
+  - numpy<2            # older package; likely incompatible with numpy 2
+  - pandas
+  - ipykernel
+  - pip
+  - pip:
+      - causalnex==0.12.1   # DYNOTEARS: from causalnex.structure.dynotears import from_pandas_dynamic
