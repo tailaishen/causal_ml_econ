@@ -1,0 +1,7 @@
+variable,lag,edge,meaning,MCI,mechanical
+WPSFD49207,0,WPSFD49207(t-0) <-- CPI(t),caused by CPI,0.605,False
+WPSFD49207,1,CPI(t-1) --> WPSFD49207(t),caused by CPI,-0.112,False
+CES3000000008,1,CES3000000008(t-1) <-> CPI(t),confounded with CPI,0.112,False
+CES3000000008,1,CPI(t-1) --> CES3000000008(t),caused by CPI,0.13,False
+CES3000000008,3,CES3000000008(t-3) o-> CPI(t),causes CPI or confounded,0.148,False
+CES3000000008,3,CPI(t-3) --> CES3000000008(t),caused by CPI,0.156,False
