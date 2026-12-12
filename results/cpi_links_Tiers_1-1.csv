@@ -1,6 +1,0 @@
-variable,lag,edge,meaning,MCI,mechanical
-WPSFD49207,0,WPSFD49207(t-0) <-- CPI(t),caused by CPI,0.607,False
-WPSFD49207,1,CPI(t-1) --> WPSFD49207(t),caused by CPI,-0.114,False
-OILPRICEx,1,OILPRICEx(t-1) --> CPI(t),causes CPI,0.186,False
-FEDFUNDS,1,FEDFUNDS(t-1) --> CPI(t),causes CPI,0.099,False
-M2SL,3,CPI(t-3) --> M2SL(t),caused by CPI,0.108,False
